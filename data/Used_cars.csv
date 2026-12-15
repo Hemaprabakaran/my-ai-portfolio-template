@@ -1,0 +1,181 @@
+car_id,brand,model,year,km_driven,fuel,owners,price_lakhs
+C001,Maruti,Swift,2022,38167,Petrol,1,5.36
+C002,Hyundai,i20,2019,36672,Petrol,2,5.23
+C003,Honda,City,2021,46404,Petrol,1,7.93
+C004,Tata,Nexon,2020,52189,Diesel,1,8.18
+C005,Hyundai,Creta,2019,47866,Diesel,2,10.56
+C006,Maruti,WagonR,2022,42918,CNG,1,5.59
+C007,Toyota,Innova,2022,36576,Diesel,1,17.81
+C008,Tata,Tiago EV,2021,59978,EV,3,6.44
+C009,Maruti,Swift,2020,26470,Petrol,2,5.78
+C010,Hyundai,i20,2019,54765,Petrol,1,4.73
+C011,Honda,City,2020,37370,Petrol,2,9.68
+C012,Tata,Nexon,2020,20986,Diesel,2,8.84
+C013,Hyundai,Creta,2021,57622,Diesel,2,10.88
+C014,Maruti,WagonR,2021,48684,CNG,2,4.33
+C015,Toyota,Innova,2021,30287,Diesel,1,14.25
+C016,Tata,Tiago EV,2021,53846,EV,1,7.28
+C017,Maruti,Swift,2020,33628,Petrol,3,5.21
+C018,Hyundai,i20,2019,41927,Petrol,1,6.03
+C019,Honda,City,2022,42527,Petrol,3,8.14
+C020,Tata,Nexon,2021,56431,Diesel,3,8.65
+C021,Hyundai,Creta,2021,49922,Diesel,2,10.51
+C022,Maruti,WagonR,2019,58394,CNG,1,4.36
+C023,Toyota,Innova,2020,51302,Diesel,2,14.51
+C024,Tata,Tiago EV,2019,20254,EV,2,5.52
+C025,Maruti,Swift,2020,39409,Petrol,3,5.38
+C026,Hyundai,i20,2019,22104,Petrol,2,5.57
+C027,Honda,City,2022,20227,Petrol,1,11.28
+C028,Tata,Nexon,2021,20952,Diesel,2,7.72
+C029,Hyundai,Creta,2022,32570,Diesel,3,11.91
+C030,Maruti,WagonR,2022,24115,CNG,1,6.06
+C031,Toyota,Innova,2019,32023,Diesel,1,15.37
+C032,Tata,Tiago EV,2021,35252,EV,1,8.73
+C033,Maruti,Swift,2022,26716,Petrol,1,6.37
+C034,Hyundai,i20,2021,21990,Petrol,3,6.72
+C035,Honda,City,2021,55059,Petrol,2,7.69
+C036,Tata,Nexon,2022,39921,Diesel,3,8.04
+C037,Hyundai,Creta,2020,41761,Diesel,2,11.45
+C038,Maruti,WagonR,2020,28191,CNG,2,4.57
+C039,Toyota,Innova,2019,35998,Diesel,2,12.65
+C040,Tata,Tiago EV,2019,28269,EV,1,6.24
+C041,Maruti,Swift,2019,44537,Petrol,1,4.13
+C042,Hyundai,i20,2019,32281,Petrol,2,6.46
+C043,Honda,City,2022,59444,Petrol,1,8.22
+C044,Tata,Nexon,2020,26177,Diesel,2,8.24
+C045,Hyundai,Creta,2022,43963,Diesel,1,13.0
+C046,Maruti,WagonR,2020,45683,CNG,3,3.78
+C047,Toyota,Innova,2019,42912,Diesel,1,13.45
+C048,Tata,Tiago EV,2021,44903,EV,2,6.94
+C049,Maruti,Swift,2020,58990,Petrol,1,5.11
+C050,Hyundai,i20,2019,28527,Petrol,1,6.33
+C051,Honda,City,2022,55684,Petrol,1,9.03
+C052,Tata,Nexon,2020,40129,Diesel,3,7.94
+C053,Hyundai,Creta,2022,41734,Diesel,3,12.59
+C054,Maruti,WagonR,2022,42023,CNG,2,5.86
+C055,Toyota,Innova,2019,52760,Diesel,1,12.44
+C056,Tata,Tiago EV,2022,39726,EV,2,7.11
+C057,Maruti,Swift,2020,54620,Petrol,3,5.21
+C058,Hyundai,i20,2020,34609,Petrol,3,5.75
+C059,Honda,City,2021,39350,Petrol,3,7.78
+C060,Tata,Nexon,2022,52021,Diesel,1,8.53
+C061,Hyundai,Creta,2019,31777,Diesel,1,10.13
+C062,Maruti,WagonR,2019,23720,CNG,2,4.59
+C063,Toyota,Innova,2021,26483,Diesel,1,14.21
+C064,Tata,Tiago EV,2020,39517,EV,2,7.6
+C065,Maruti,Swift,2022,36958,Petrol,1,6.11
+C066,Hyundai,i20,2020,23650,Petrol,2,7.26
+C067,Honda,City,2019,25592,Petrol,1,9.0
+C068,Tata,Nexon,2021,29837,Diesel,1,9.22
+C069,Hyundai,Creta,2019,34919,Diesel,1,11.11
+C070,Maruti,WagonR,2021,52355,CNG,1,4.91
+C071,Toyota,Innova,2022,25581,Diesel,2,14.48
+C072,Tata,Tiago EV,2021,26267,EV,1,6.76
+C073,Maruti,Swift,2020,31562,Petrol,1,5.36
+C074,Hyundai,i20,2022,22946,Petrol,1,7.75
+C075,Honda,City,2019,52270,Petrol,3,6.4
+C076,Tata,Nexon,2022,42124,Diesel,1,9.73
+C077,Hyundai,Creta,2020,58741,Diesel,1,9.45
+C078,Maruti,WagonR,2022,52897,CNG,2,4.93
+C079,Toyota,Innova,2019,48243,Diesel,3,15.51
+C080,Tata,Tiago EV,2022,58555,EV,2,9.05
+C081,Maruti,Swift,2022,48555,Petrol,1,6.75
+C082,Hyundai,i20,2019,29155,Petrol,3,5.51
+C083,Honda,City,2020,29310,Petrol,1,8.32
+C084,Tata,Nexon,2022,41749,Diesel,3,7.93
+C085,Hyundai,Creta,2021,26141,Diesel,1,13.7
+C086,Maruti,WagonR,2019,52385,CNG,1,3.74
+C087,Toyota,Innova,2019,20683,Diesel,3,14.69
+C088,Tata,Tiago EV,2021,53128,EV,3,7.21
+C089,Maruti,Swift,2019,40115,Petrol,3,5.25
+C090,Hyundai,i20,2022,28043,Petrol,2,7.29
+C091,Honda,City,2022,55254,Petrol,2,9.42
+C092,Tata,Nexon,2021,41408,Diesel,2,7.58
+C093,Hyundai,Creta,2021,20770,Diesel,3,12.49
+C094,Maruti,WagonR,2022,21405,CNG,2,4.56
+C095,Toyota,Innova,2022,23758,Diesel,1,18.95
+C096,Tata,Tiago EV,2022,56078,EV,1,7.75
+C097,Maruti,Swift,2021,32308,Petrol,2,6.33
+C098,Hyundai,i20,2020,28488,Petrol,2,6.62
+C099,Honda,City,2022,32651,Petrol,1,10.53
+C100,Tata,Nexon,2022,52157,Diesel,1,7.46
+C101,Hyundai,Creta,2022,30464,Diesel,1,13.88
+C102,Maruti,WagonR,2021,35368,CNG,1,5.41
+C103,Toyota,Innova,2022,23239,Diesel,2,16.81
+C104,Tata,Tiago EV,2020,26266,EV,1,6.51
+C105,Maruti,Swift,2020,23363,Petrol,1,5.97
+C106,Hyundai,i20,2021,50051,Petrol,2,6.52
+C107,Honda,City,2022,46326,Petrol,1,9.08
+C108,Tata,Nexon,2021,24453,Diesel,3,8.51
+C109,Hyundai,Creta,2021,48630,Diesel,2,12.29
+C110,Maruti,WagonR,2019,53368,CNG,1,3.92
+C111,Toyota,Innova,2022,20414,Diesel,2,14.99
+C112,Tata,Tiago EV,2021,31963,EV,1,6.96
+C113,Maruti,Swift,2022,55559,Petrol,2,5.91
+C114,Hyundai,i20,2022,45007,Petrol,2,8.16
+C115,Honda,City,2019,49915,Petrol,3,6.69
+C116,Tata,Nexon,2019,47444,Diesel,1,7.25
+C117,Hyundai,Creta,2022,54991,Diesel,1,13.01
+C118,Maruti,WagonR,2021,57032,CNG,3,4.7
+C119,Toyota,Innova,2021,59379,Diesel,2,17.61
+C120,Tata,Tiago EV,2021,35924,EV,2,8.16
+C121,Maruti,Swift,2019,43069,Petrol,1,5.35
+C122,Hyundai,i20,2022,30444,Petrol,1,8.39
+C123,Honda,City,2019,35267,Petrol,1,8.25
+C124,Tata,Nexon,2022,23942,Diesel,1,9.1
+C125,Hyundai,Creta,2020,27791,Diesel,2,10.7
+C126,Maruti,WagonR,2019,36024,CNG,2,3.76
+C127,Toyota,Innova,2022,49150,Diesel,3,17.62
+C128,Tata,Tiago EV,2019,53863,EV,2,6.85
+C129,Maruti,Swift,2021,57226,Petrol,2,4.45
+C130,Hyundai,i20,2021,32860,Petrol,3,5.96
+C131,Honda,City,2019,56488,Petrol,2,7.87
+C132,Tata,Nexon,2021,24635,Diesel,1,8.38
+C133,Hyundai,Creta,2022,49754,Diesel,1,13.6
+C134,Maruti,WagonR,2020,24288,CNG,3,4.81
+C135,Toyota,Innova,2020,20243,Diesel,1,15.74
+C136,Tata,Tiago EV,2021,54164,EV,3,7.54
+C137,Maruti,Swift,2020,32660,Petrol,1,4.45
+C138,Hyundai,i20,2019,36744,Petrol,1,4.72
+C139,Honda,City,2020,32165,Petrol,2,7.42
+C140,Tata,Nexon,2019,42278,Diesel,1,6.22
+C141,Hyundai,Creta,2019,21070,Diesel,2,11.18
+C142,Maruti,WagonR,2020,22449,CNG,1,3.7
+C143,Toyota,Innova,2019,23270,Diesel,1,14.55
+C144,Tata,Tiago EV,2022,45102,EV,1,7.86
+C145,Maruti,Swift,2021,47458,Petrol,2,5.04
+C146,Hyundai,i20,2022,45364,Petrol,1,6.69
+C147,Honda,City,2019,20635,Petrol,2,7.13
+C148,Tata,Nexon,2020,32058,Diesel,2,6.77
+C149,Hyundai,Creta,2020,24336,Diesel,1,12.14
+C150,Maruti,WagonR,2021,20658,CNG,2,5.63
+C151,Toyota,Innova,2019,54681,Diesel,2,11.67
+C152,Tata,Tiago EV,2022,35722,EV,3,9.2
+C153,Maruti,Swift,2021,35879,Petrol,2,5.12
+C154,Hyundai,i20,2020,53673,Petrol,2,5.9
+C155,Honda,City,2020,50401,Petrol,1,8.02
+C156,Tata,Nexon,2019,48540,Diesel,2,7.69
+C157,Hyundai,Creta,2022,30405,Diesel,1,12.69
+C158,Maruti,WagonR,2020,20743,CNG,1,3.71
+C159,Toyota,Innova,2021,24948,Diesel,1,16.21
+C160,Tata,Tiago EV,2020,39403,EV,2,6.11
+C161,Maruti,Swift,2021,36783,Petrol,1,5.4
+C162,Hyundai,i20,2020,50269,Petrol,3,5.8
+C163,Honda,City,2019,30777,Petrol,2,6.92
+C164,Tata,Nexon,2022,20125,Diesel,2,7.83
+C165,Hyundai,Creta,2022,46217,Diesel,2,14.04
+C166,Maruti,WagonR,2022,21134,CNG,1,6.11
+C167,Toyota,Innova,2020,48545,Diesel,2,12.84
+C168,Tata,Tiago EV,2020,34596,EV,1,7.25
+C169,Maruti,Swift,2020,26399,Petrol,3,5.69
+C170,Hyundai,i20,2019,22103,Petrol,1,5.69
+C171,Honda,City,2019,51469,Petrol,2,8.39
+C172,Tata,Nexon,2021,59532,Diesel,1,7.03
+C173,Hyundai,Creta,2019,54270,Diesel,3,11.08
+C174,Maruti,WagonR,2022,46731,CNG,3,5.45
+C175,Toyota,Innova,2022,33748,Diesel,3,18.81
+C176,Tata,Tiago EV,2020,58467,EV,1,6.73
+C177,Maruti,Swift,2020,52647,Petrol,3,4.54
+C178,Hyundai,i20,2019,43793,Petrol,2,4.91
+C179,Skoda,Octavia,2018,52000,Petrol,2,11.5
+C180,Maruti,Swift,2022,0,Petrol,1,7.2
