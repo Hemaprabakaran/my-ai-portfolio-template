@@ -2,7 +2,7 @@
 
 > A Streamlit app that helps a buyer judge whether a used car's asking price is **Fair, High or Low** by comparing it with similar cars. The verdict comes from a **pandas rule**; the AI only explains it.
 
-**🔗 Live app:** https://my-ai-portfolio-template-ueirg5hgjdq2t8yxyax8ds.streamlit.app/
+**🔗 Live app:** https://used-car-price-insight-assistant.streamlit.app/
 
 **Assignment:** AI-27 · Generative AI Mini-Project · T.I.M.E. Placement Training Programme
 **Tech stack:** Streamlit · Pandas · Altair · Groq API
@@ -204,7 +204,7 @@ Full details are in [`test-log.md`](test-log.md).
 
 ## 11. Live App Link
 
-👉 **https://my-ai-portfolio-template-ueirg5hgjdq2t8yxyax8ds.streamlit.app/**
+👉 **https://used-car-price-insight-assistant.streamlit.app/**
 
 ---
 
