@@ -1,11 +1,47 @@
 # 🚗 Used Car Price Insight Assistant
 
-> A Streamlit app that helps a buyer judge whether a used car's asking price is **Fair, High or Low** by comparing it with similar cars. The verdict comes from a **pandas rule**; the AI only explains it.
+> A Streamlit application that helps buyers understand whether a used car's asking price is **Fair, High or Low** by comparing it with similar cars. The verdict is calculated using **pandas**, while AI provides explanations and useful insights.
 
-**🔗 Live app:** https://used-car-price-insight-assistant.streamlit.app/
+T.I.M.E. Generative AI Mini-Project **AI-27**
 
-**Assignment:** AI-27 · Generative AI Mini-Project · T.I.M.E. Placement Training Programme
-**Tech stack:** Streamlit · Pandas · Altair · Groq API
+<p align="center">
+  <a href="https://used-car-price-insight-assistant.streamlit.app/">
+    <img src="https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white" alt="Live Demo">
+  </a>
+  <img src="https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Data_Analysis-Pandas-150458?logo=pandas&logoColor=white" alt="Pandas">
+  <img src="https://img.shields.io/badge/LLM-Groq-F55036" alt="Groq">
+</p>
+
+**Live app:** [https://used-car-price-insight-assistant.streamlit.app/](https://used-car-price-insight-assistant.streamlit.app/)
+
+---
+
+## About me
+
+| | |
+|---|---|
+| **Name** | Hema P |
+| **Degree** | B.E. Computer Science and Engineering |
+| **College** | Sathyabama Institute of Science and Technology, Chennai |
+| **Course** | Generative AI Placement Training Programme, T.I.M.E. |
+| **Project** | Individual AI Mini-Project AI-27: Used Car Price Insight Assistant |
+
+---
+
+## Skills Learned
+
+- **Prompt Engineering:** Designing effective prompts to generate structured AI responses.
+- **Working with LLM APIs:** Integrating Groq API and handling AI responses and errors.
+- **Python and Pandas:** Processing datasets, filtering comparable cars and calculating median prices.
+- **Streamlit:** Developing an interactive web application with CSV upload and data visualisation.
+- **Data Analysis:** Analysing car details and comparing used car prices.
+- **AI Integration:** Combining rule-based calculations with AI-generated explanations.
+- **Responsible AI:** Ensuring AI explains results without changing the calculated price verdict.
+- **Testing and Debugging:** Testing different inputs, handling edge cases and fixing errors.
+- **Git and GitHub:** Managing project files and maintaining version control.
+- **Deployment:** Deploying the application using Streamlit Community Cloud.
+
 
 ---
 
@@ -208,4 +244,4 @@ Full details are in [`test-log.md`](test-log.md).
 
 ---
 
-*Built as part of the T.I.M.E. Placement Training Programme (Generative AI, AI-27).*
+<p align="center">Built by <b>Hema P </b> · B.E. CSE,Sathyabama Institute of Science and Technology</p>
