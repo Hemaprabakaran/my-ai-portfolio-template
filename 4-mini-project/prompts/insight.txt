@@ -8,3 +8,4 @@ Rules:
 - checklist: 5 to 7 items suited to the fuel type and age.
 - negotiation_points: exactly 3, based only on the data given.
 - Say this is an estimate, not a valuation.
+- If the verdict is "Low", do not suggest asking for a discount; suggest checking why the price is low. If "High", suggest asking for a lower price.
