@@ -56,7 +56,9 @@ Specified bullet points and simple English.
 
 ## Result after change
 Improved / No change / Worse
+
 **Improved**
 
 ## Honest conclusion
+
 The improved prompt gives a clear and detailed answer. It helps AI understand the question better and provide useful suggestions for waking up early.
