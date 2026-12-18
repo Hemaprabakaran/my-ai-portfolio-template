@@ -227,17 +227,17 @@ Full details are in [`test-log.md`](test-log.md).
 
 ## 9. Improvement and Re-test
 
-**Prompt change made (ONE):** _<write the exact change you made to `prompts/insight.txt`>_
+**Prompt change made (ONE):** In `prompts/insight.txt` I added one rule: "If the verdict is Low, do not suggest asking for a discount; suggest checking why the price is low. If High, suggest asking for a lower price."
 
-**Why:** _<what problem you saw before the change>_
+**Why:** Before the change, for car C040 (Tata Tiago EV, asking Rs 6.24 L, 10.2% below the comparable median of Rs 6.95 L, verdict Low), the AI negotiation points did not match the verdict. It said to "bring the price closer to the median" and to use the 10.2% difference as leverage for a discount, even though the price was already below the median.
 
-**Re-test result:** _<what changed after re-testing, and honestly whether it helped or not>_
+**Re-test result:** After the change I tested C040 again. The negotiation points now suggest checking the car instead of asking for a discount: request a detailed battery health report, ask for recent service records, and verify the remaining warranty coverage. The mismatch with the Low verdict is gone, so it helped. One small issue remains: the explanation still uses the words "low valuation" and does not say clearly that this is an estimate, not a valuation, which can be improved in a future prompt change.
 
 ---
 
 ## 10. Responsible AI Checks
 
-- **Estimate, not a valuation:** shown clearly at the top of the app and required in every AI answer.
+- **Estimate, not a valuation:** the AI prompt asks for this wording in every answer, but the model does not always follow it (see section 9).
 - **No claims about car condition:** the data does not show it; the AI only suggests things to *check*.
 - **Verdict is rule-based:** Fair / High / Low comes from pandas (±10% of median), never from the AI.
 - **Honest low-data handling:** with fewer than 3 comparables the app shows *Not enough data* instead of guessing.
@@ -245,7 +245,7 @@ Full details are in [`test-log.md`](test-log.md).
 - **Minimal data to the AI:** only a small summary is sent, never the whole CSV.
 - **No real personal or confidential data:** the dataset is synthetic.
 - **No secrets in the repo:** the API key lives in `.env` / Streamlit Secrets only.
-
+  
 ---
 
 ## 11. Live App Link
@@ -254,4 +254,4 @@ Full details are in [`test-log.md`](test-log.md).
 
 ---
 
-<p align="center">Built by <b>Hema P </b> · B.E. CSE,Sathyabama Institute of Science and Technology</p>
+<p align="center">Built by <b>Hema P</b> · B.E. CSE, Sathyabama Institute of Science and Technology</p>
