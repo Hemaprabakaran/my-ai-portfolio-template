@@ -1,0 +1,17 @@
+PROMPT NAME: Explanation
+PURPOSE: Explain the pandas-calculated verdict in simple words (AI never decides the verdict).
+INPUT FIELDS: car, verdict, comparable_count, median_price_lakhs, difference_percent
+
+BEFORE (weak version):
+Tell me about this car price.
+Result: long, generic answer, ignored the verdict and median. Score: 4/10
+
+AFTER (final prompt):
+You are a used car price assistant. You get a car, a verdict (High / Fair / Low / Not enough data),
+the comparable median price and the percent difference.
+Do not change or recalculate the verdict. Explain it in 2-3 simple sentences using only the numbers given.
+If the verdict is "Not enough data", say there are too few comparable cars. Do not invent market data.
+Return JSON with a string field "explanation".
+Result: short, correct explanation using the given numbers. Score: 9/10
+
+SCORING (out of 10): uses given numbers (3), keeps the given verdict (3), simple English (2), no made-up facts (2)

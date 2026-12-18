@@ -1,0 +1,16 @@
+PROMPT NAME: Negotiation Points
+PURPOSE: Give exactly 3 negotiation points based on the verdict and median.
+INPUT FIELDS: car, verdict, median_price_lakhs, difference_percent
+
+BEFORE (weak version):
+How to negotiate for this car?
+Result: very general advice, no link to the price data. Score: 5/10
+
+AFTER (final prompt):
+Give exactly 3 negotiation points for the buyer based on the verdict, median price and percent difference.
+If the verdict is High, suggest asking for a lower price. If Fair, suggest small extras or a small discount.
+If Low, warn the buyer to check the car carefully. Each point is one short sentence.
+Do not invent any prices. Return JSON with a list field "negotiation_points".
+Result: 3 clear points that match the verdict. Score: 9/10
+
+SCORING (out of 10): matches the verdict (3), practical (3), short and clear (2), no made-up facts (2)

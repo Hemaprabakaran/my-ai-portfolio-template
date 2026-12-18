@@ -1,0 +1,16 @@
+PROMPT NAME: Pre-Purchase Checklist
+PURPOSE: Give the buyer things to check before buying this specific car.
+INPUT FIELDS: car (brand, model, fuel, age_years, km_driven, owners)
+
+BEFORE (weak version):
+What should I check before buying a used car?
+Result: long list, not specific to the car. Score: 5/10
+
+AFTER (final prompt):
+Using the car details given, write a checklist of 5 to 6 things to check before buying this used car
+(documents, service history, engine, tyres, accident signs, insurance).
+Mention fuel type, age or km driven where it matters. Maximum 12 words per item.
+Return JSON with a list field "checklist".
+Result: short checklist matched to the car. Score: 8/10
+
+SCORING (out of 10): fits the car (3), covers key areas (3), short and clear (2), no made-up facts (2)

@@ -1,0 +1,14 @@
+PROMPT NAME: Output Rules
+PURPOSE: Force a safe JSON output that the app can read without errors.
+
+BEFORE (weak version):
+Give me the insight.
+Result: free text, app could not read it. Score: 3/10
+
+AFTER (final prompt):
+Reply with JSON only, no extra text. Use exactly these keys:
+"explanation" (string), "checklist" (list of strings), "negotiation_points" (list of 3 strings).
+Use only the data given. If the data is not enough, say so inside "explanation".
+Result: app reads the reply without errors. Score: 10/10
+
+SCORING (out of 10): valid JSON (4), all keys present (3), exactly 3 negotiation points (2), no extra text (1)
