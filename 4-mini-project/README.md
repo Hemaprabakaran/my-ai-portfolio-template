@@ -129,7 +129,13 @@ All prompts are in the [`prompts/`](prompts/) folder:
 
 | File | Purpose |
 |---|---|
-| `prompts/insight.txt` | System prompt that makes the AI return JSON with the explanation, checklist and negotiation points |
+| `prompts/insight.txt` | **Main system prompt used by the app.** Makes the AI return JSON with the explanation, checklist and negotiation points |
+| `prompts/explanation.txt` | Prompt template: explains the pandas verdict in simple words (before / after / score) |
+| `prompts/checklist.txt` | Prompt template: pre-purchase checklist for the selected car (before / after / score) |
+| `prompts/negotiation.txt` | Prompt template: exactly 3 negotiation points based on the verdict (before / after / score) |
+| `prompts/output_rules.txt` | Prompt template: JSON-only output rules so the app can read the reply (before / after / score) |
+
+The app reads only `insight.txt`. The other four files document the prompt design, each with a weak version (before), the final version (after) and a score out of 10.
 
 Key prompt rules: *explain the verdict, never change it · use only the given numbers, never calculate · never claim the car's condition · say it is an estimate, not a valuation · if "Not enough data", do not call the price fair, high or low.*
 
@@ -153,7 +159,11 @@ The model can be changed with the `GROQ_MODEL` setting.
 ├── data/
 │   └── used_cars.csv     # Sample dataset (180 synthetic rows)
 ├── prompts/
-│   └── insight.txt       # AI prompt
+│   ├── insight.txt       # AI prompt used by the app
+│   ├── explanation.txt   # Prompt template with before / after / score
+│   ├── checklist.txt     # Prompt template with before / after / score
+│   ├── negotiation.txt   # Prompt template with before / after / score
+│   └── output_rules.txt  # Prompt template with before / after / score
 ├── test-log.md           # Test inputs and pass / fail
 └── README.md
 ```
