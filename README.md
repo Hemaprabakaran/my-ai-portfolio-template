@@ -1,4 +1,4 @@
-# my-ai-portfolio-template
+# My AI Portfolio
 
 **Name:** Hema P<br>
 **Reg.No:** 44110260<br>
