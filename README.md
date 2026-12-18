@@ -3,7 +3,7 @@
 **Name:** Hema P<br>
 **Reg.No:** 44110260<br>
 **Course:** T.I.M.E. Generative AI Placement Training Programme<br>
-**Batch / Year:** 2026
+**Batch / Year:**  B.E. CSE, 2024-2028 batch (3rd year)
 
 ## About Me
 
