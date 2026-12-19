@@ -20,13 +20,14 @@ I am Hema P, a Computer Science and Engineering student at Sathyabama Institute 
 
 ## My Work
 
-| Folder | What is Inside |
-|:---:|---|
-| [1-prompt-template](1-prompt-template) | Prompts with before-and-after comparisons and scores across AI tools |
-| [2-ai-coding](2-ai-coding) | AI-generated code, bug identification and fixes |
-| [3-productivity](3-productivity) | Professional email and presentation outline |
-| [4-mini-project](4-mini-project) | Used Car Price Insight Assistant (AI-27), a deployed Streamlit app with AI insights |
-| [5-reflection.md](5-reflection.md) | My learning experience, AI strengths and limitations |
+| Day | Folder | What is inside |
+|-----|--------|----------------|
+| 1 | [day1](day1/) | Hallucination log, tool comparison |
+| 2 | [1-prompt-templates](1-prompt-templates/) | 5 best prompts, before and after, score sheet |
+| 3-4 | [2-ai-coding](2-ai-coding/) | Code the AI wrote, a bug I found and fixed |
+| 4 | [3-productivity](3-productivity/) | Summary, email, slide outline |
+| 5 | [4-mini-project](4-mini-project/) | Team project and my role |
+| 5 | [5-reflection.md](5-reflection.md) | What AI did well, where it failed |
 
 **Live app:** [used-car-price-insight-assistant.streamlit.app](https://used-car-price-insight-assistant.streamlit.app/)
 
