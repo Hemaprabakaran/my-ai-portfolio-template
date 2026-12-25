@@ -40,7 +40,7 @@ Use an encouraging tone.
 | Claude | before | 3 | 3 | 4 | 3 |
 | Claude | after | 4 | 5 | 5 | 5 |
 | Copilot | before | 3 | 4 | 3 | 3 |
-| Copilot | after | 4.5 | 5 | 5 | 5 |
+| Copilot | after | 4 | 5 | 5 | 5 |
 
 ## Failure observed
 
