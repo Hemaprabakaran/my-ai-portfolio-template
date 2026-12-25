@@ -1,4 +1,4 @@
-# Prompt 01: <short title>
+# Prompt 01: How AI Can Help Us Wake Up Early
 
 **Task:** How can AI help us wake up early?
 
@@ -55,7 +55,7 @@ Asked for useful tips and examples.
 Specified bullet points and simple English.
 
 ## Result after change
-Improved / No change / Worse
+
 
 **Improved**
 
