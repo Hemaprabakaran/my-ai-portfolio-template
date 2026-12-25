@@ -23,7 +23,7 @@ I am Hema P, a Computer Science and Engineering student at Sathyabama Institute 
 | Day | Folder | What is inside |
 |-----|--------|----------------|
 | 1 | [day1](day1/) | Hallucination log, tool comparison |
-| 2 | [1-prompt-templates](1-prompt-templates/) | 5 best prompts, before and after, score sheet |
+| 2 | [1-prompt-templates](1-prompt-template/) | 5 best prompts, before and after, score sheet |
 | 3-4 | [2-ai-coding](2-ai-coding/) | Code the AI wrote, a bug I found and fixed |
 | 4 | [3-productivity](3-productivity/) | Summary, email, slide outline |
 | 5 | [4-mini-project](4-mini-project/) | Team project and my role |
