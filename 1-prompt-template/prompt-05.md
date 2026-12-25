@@ -34,13 +34,13 @@ Use a supportive teaching tone.
 
 | Tool | Version | Relevance | Format | Tone | Accuracy |
 |---|---|---:|---:|---:|---:|
-| ChatGPT | before | 3 | 3.3 | 3 | 3 |
+| ChatGPT | before | 3 | 3 | 3 | 3 |
 | ChatGPT | after | 5 | 5 | 5 | 5 |
 | Gemini | before | 3 | 3 | 3 | 3 |
 | Gemini | after | 5 | 5 | 5 | 4 |
 | Claude | before | 3 | 3 | 4 | 3 |
 | Claude | after | 5 | 5 | 5 | 5 |
-| Copilot | before | 3 | 4.1 | 3.5 | 3 |
+| Copilot | before | 3 | 4 | 3 | 3 |
 | Copilot | after | 5 | 5 | 5 | 5 |
 
 ## Failure observed
