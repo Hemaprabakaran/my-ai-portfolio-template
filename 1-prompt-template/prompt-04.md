@@ -39,7 +39,7 @@ Make it suitable for beginners.
 | Gemini | after | 5 | 5 | 5 | 4 |
 | Claude | before | 3 | 3 | 4 | 3 |
 | Claude | after | 5 | 5 | 5 | 5 |
-| Copilot | before | 3.2 | 4 | 3 | 3 |
+| Copilot | before | 3 | 4 | 3 | 3 |
 | Copilot | after | 5 | 4 | 5 | 5 |
 
 ## Failure observed
